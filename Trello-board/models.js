@@ -1,6 +1,6 @@
 
-const mongoose = require("mongoose")    
-mongoose.connect("mongodb+srv://legendcoder0007_db_user:GTf15ezjSdhcVo1l@100xapps.2gjgumx.mongodb.net/Trello")
+const mongoose = require("mongoose")  
+mongoose.connect(process.env.MONGO_URI)  
 const userSchema = mongoose.Schema({
     username: String,
     password: String

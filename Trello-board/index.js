@@ -3,6 +3,7 @@ const jwt = require("jsonwebtoken");
 const { authMiddleware } = require("./authMiddleware")
 const {userModel, organizationModel} = require("./models");
 const { default: mongoose } = require("mongoose");
+require("dotenv").config();
 
 let BOARD_ID = 1;
 let ISSUES_ID = 1;
